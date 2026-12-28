@@ -1,0 +1,2 @@
+# Accessibility
+Semantic landmarks, skip navigation, visible focus, native labels/selects/date inputs, live estimate and filtered-count announcements. Gallery uses native dialog, Escape, previous/next and arrow keys, with focus restoration. Reduced-motion preference avoids scroll animation and transitions. Layout collapses to one column on small screens. Verify with keyboard, zoom and assistive technology before real deployment; this document is not a formal compliance certification.
