@@ -1,0 +1,1 @@
+Asterfen Lodge is an MIT-licensed static template for a fictional property. See README.md, docs/customization.md and ASSETS.md. No booking, tracking, payment or backend.
