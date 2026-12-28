@@ -1,0 +1,2 @@
+# Asset provenance
+All six local WebP photographs were generated specifically for this fictional template, and edited/cropped for its layout. They do not show an actual advertised property. No external stock photographs, fonts, third-party audio or copied source are included. Reuse imagery subject to applicable generation terms; replace it with licensed property photography for commercial deployment. The MIT license covers original source code.
